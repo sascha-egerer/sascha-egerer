@@ -50,12 +50,12 @@ Flowd is a TYPO3 Consultant Partner and a Silver Member of the TYPO3 Association
  
 ## Latest releases
  
-<!-- RELEASES:START -->- 2026-11-24: [Phirewall 0.11.1](https://github.com/flowd/phirewall-src/releases/tag/0.11.1)
+<!-- RELEASES:START -->
+- 2026-11-24: [Phirewall 0.11.1](https://github.com/flowd/phirewall-src/releases/tag/0.11.1)
 - 2026-11-12: [Firewall for TYPO3 0.10.0](https://github.com/flowd/typo3-firewall/releases/tag/0.10.0)
 - 2026-11-06: [Phirewall 0.11.0](https://github.com/flowd/phirewall-src/releases/tag/0.11.0)
 - 2026-11-04: [Look 1.1.1](https://github.com/flowd/typo3-look/releases/tag/1.1.1)
-- 2026-11-04: [FluidStan 0.3.1](https://github.com/fluidstan/fluidstan/releases/tag/0.3.1)
-<!-- RELEASES:END -->
+- 2026-11-04: [FluidStan 0.3.1](https://github.com/fluidstan/fluidstan/releases/tag/0.3.1)<!-- RELEASES:END -->
  
 ## Latest from the Flowd blog
  
