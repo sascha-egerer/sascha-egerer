@@ -55,7 +55,11 @@ Flowd is a TYPO3 Consultant Partner and a Silver Member of the TYPO3 Association
  
 ## Latest from the Flowd blog
  
-<!-- BLOG:START -->
+<!-- BLOG:START -->- 2026-10-30: [FluidStan 0.3: Variablen aus ViewHelpern, Strict Mode, Baseline](https://www.flowd.de/blog/fluidstan-0-3-viewhelper-variablen-strict-mode-baseline/)
+- 2026-10-14: [FluidStan: statische Analyse für Fluid-Templates](https://www.flowd.de/blog/fluidstan-statische-analyse-fuer-fluid-templates/)
+- 2026-09-17: [Look: Echte Frontend-Vorschau im TYPO3-Seiten­modul](https://www.flowd.de/blog/typo3-look-frontend-vorschau/)
+- 2026-09-11: [Wir sind TYPO3 Consultant Partner](https://www.flowd.de/blog/typo3-consultant-partner/)
+- 2026-08-10: [T3DD26: Nach neun Jahren zurück auf der TYPO3-Bühne](https://www.flowd.de/blog/t3dd26-phirewall-developer-days/)
 <!-- BLOG:END -->
  
 More articles on [flowd.de/blog](https://www.flowd.de/blog) (German and English).
