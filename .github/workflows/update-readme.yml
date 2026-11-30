@@ -1,0 +1,45 @@
+name: Update profile README
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # daily, 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-readme
+  cancel-in-progress: false
+
+env:
+  TZ: Europe/Berlin # dates in the README use German local time
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Latest blog posts
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: BLOG
+          feed_list: https://www.flowd.de/blog/rss.xml
+          max_post_count: 5
+          date_format: yyyy-mm-dd
+          template: "- $date: [$title]($url)$newline"
+          commit_message: Update blog posts
+
+      - name: Latest releases
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: RELEASES
+          feed_list: https://github.com/fluidstan/fluidstan/releases.atom,https://github.com/flowd/phirewall-src/releases.atom,https://github.com/flowd/typo3-firewall/releases.atom,https://github.com/flowd/typo3-look/releases.atom,https://github.com/sascha-egerer/phpstan-typo3/releases.atom
+          feed_names: FluidStan,Phirewall,Firewall for TYPO3,Look,phpstan-typo3
+          max_post_count: 5
+          date_format: yyyy-mm-dd
+          # Some release titles already contain the project name, keep only the version
+          item_exec: post.title = post.title.split(' ').pop();
+          template: "- $date: [$feedName $title]($url)$newline"
+          commit_message: Update releases
