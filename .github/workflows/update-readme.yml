@@ -28,7 +28,7 @@ jobs:
           feed_list: https://www.flowd.de/blog/rss.xml
           max_post_count: 5
           date_format: yyyy-mm-dd
-          template: "- $date: [$title]($url)$newline"
+          template: "$newline- $date: [$title]($url)"
           commit_message: Update blog posts
 
       - name: Latest releases
@@ -41,5 +41,5 @@ jobs:
           date_format: yyyy-mm-dd
           # Some release titles already contain the project name, keep only the version
           item_exec: post.title = post.title.split(' ').pop();
-          template: "- $date: [$feedName $title]($url)$newline"
+          template: "$newline- $date: [$feedName $title]($url)"
           commit_message: Update releases
